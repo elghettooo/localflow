@@ -1,0 +1,35 @@
+# Ignore build artifacts
+*.spec.bak
+
+# Python
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# LocalFlow data
+history.json
+license.key
+data.db
+payments.db
+.env
+
+# OS
+.DS_Store
+Thumbs.db
